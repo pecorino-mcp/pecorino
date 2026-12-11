@@ -88,3 +88,7 @@ fts_uring_data/
 test_ingest_fts/
 test_kuzu
 test_kuzu/
+
+# AI agent instructions & local workflow docs
+.agents/
+docs/agent_skills.md
